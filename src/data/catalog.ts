@@ -51,12 +51,12 @@ export const BRAND = {
 };
 
 export const IMAGES = {
-  heroShowroom: '/src/assets/images/hero_showroom_1796567894195.jpg',
-  craftWorkshop: '/src/assets/images/craft_workshop_1796567895125.jpg',
-  amaraSofa: '/src/assets/images/amara_sofa_1796567895459.jpg',
-  niaLounge: '/src/assets/images/nia_lounge_1796567895791.jpg',
-  koraDining: '/src/assets/images/kora_dining_1796567896622.jpg',
-  zuriBed: '/src/assets/images/zuri_bed_1796567896749.jpg',
+  heroShowroom: `${import.meta.env.BASE_URL}src/assets/images/hero_showroom_1796567894195.jpg`,
+  craftWorkshop: `${import.meta.env.BASE_URL}src/assets/images/craft_workshop_1796567895125.jpg`,
+  amaraSofa: `${import.meta.env.BASE_URL}src/assets/images/amara_sofa_1796567895459.jpg`,
+  niaLounge: `${import.meta.env.BASE_URL}src/assets/images/nia_lounge_1796567895791.jpg`,
+  koraDining: `${import.meta.env.BASE_URL}src/assets/images/kora_dining_1796567896622.jpg`,
+  zuriBed: `${import.meta.env.BASE_URL}src/assets/images/zuri_bed_1796567896749.jpg`,
 };
 
 export function getWhatsAppUrl(message: string): string {
