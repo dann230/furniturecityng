@@ -47,7 +47,7 @@ export const BRAND = {
   addressLine1: 'Empire Gold Tower, Plot 50 sector Centre A/B15,',
   addressLine2: 'Wole Soyinka way, Katampe, Abuja.',
   hours: 'Mon–Sat · 8:30 AM–6:00 PM',
-  logoSrc: '/assets/aistudio/e7f1868a-1fe8-474e-87d7-503b6b57bc46_49e70825.jpg',
+  logoSrc: `${import.meta.env.BASE_URL}assets/aistudio/e7f1868a-1fe8-474e-87d7-503b6b57bc46_49e70825.jpg`,
 };
 
 export const IMAGES = {
