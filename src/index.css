@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --background: #F6F3EC;
+  --foreground: #201D1A;
+  --card: #FAF8F3;
+  --secondary: #ECE6DA;
+  --primary: #5D4332;
+  --primary-foreground: #FAF8F3;
+  --muted-foreground: #6B6359;
+  --border: #DED7CA;
+  --success: #2F6B4F;
+  --destructive: #A8382B;
+  --hero-ink: #FCFAF6;
+}
+
+.dark {
+  --background: #141210;
+  --foreground: #F2ECE3;
+  --card: #1C1916;
+  --secondary: #221E1A;
+  --primary: #C7A17A;
+  --primary-foreground: #141210;
+  --muted-foreground: #A69D91;
+  --border: #302A24;
+  --success: #3B825E;
+  --destructive: #D96557;
+  --hero-ink: #FCFAF6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1), color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
